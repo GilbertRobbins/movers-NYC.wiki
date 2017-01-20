@@ -20,4 +20,4 @@ _When you narrow down on any of the movers in Manhattan, it has to be done legal
 
 _One has to have a flexible set of mind while hiring the NYC moving companies. The movers will make sure that everything is under control and the delivery is undertaken on time. However, there can be unseen or unexpected situations that one has to be ready for. So, when you hire the movers, make sure you are ready for any unexpected instances. The movers will do their best to follow the schedules. At the same time, one has to be a bit thoughtful for late deliveries due to bad climate or accidents._
 
-_Before you think of hiring any of the movers NYC, you should research on them extensively. Go through every piece of information about them that you come across. Until you are affirmative on the nature of services, do not hire any._
+_Before you think of hiring any of the [movers NYC](http://www.movingrightalong.com/about.html), you should research on them extensively. Go through every piece of information about them that you come across. Until you are affirmative on the nature of services, do not hire any._
